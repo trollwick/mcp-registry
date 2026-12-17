@@ -1,0 +1,22 @@
+name: screenhawk
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devtools
+  tags:
+    - devtools
+    - design
+    - frontend
+    - remote
+about:
+  title: Screenhawk
+  description: Templates as code, so your agent's pages don't look the same
+  icon: https://screenhawk.dev/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://screenhawk.dev/mcp
+oauth:
+  - provider: screenhawk
+    secret: screenhawk.personal_access_token
+    env: SCREENHAWK_PERSONAL_ACCESS_TOKEN
